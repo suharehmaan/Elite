@@ -1,0 +1,25 @@
+{
+  "name": "elite-homecare",
+  "version": "1.0.0",
+  "description": "Elite HomeCare - Professional Home Health Care Services Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python backend/app.py",
+    "build": "echo 'Static site - no build required'",
+    "start": "python backend/app.py"
+  },
+  "keywords": [
+    "homecare",
+    "healthcare",
+    "senior-care",
+    "medical-services",
+    "elite-homecare"
+  ],
+  "author": "Elite HomeCare LLC",
+  "license": "Proprietary",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
