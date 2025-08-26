@@ -3,7 +3,13 @@
   margin:0; padding:0; box-sizing:border-box;
   font-family:'Poppins', sans-serif;
 }
-body{color:#333; line-height:1.6;}
+:root{
+  --accent:#0066cc;
+  --accent-dark:#004c99;
+  --light-grey:#f7f7f7;
+}
+
+body{color:#333; line-height:1.6; background:#fff;}
 img{max-width:100%; display:block;}
 a{text-decoration:none; color:#0066cc;}
 .btn-primary,.btn-secondary,.btn-link{
@@ -22,6 +28,25 @@ a{text-decoration:none; color:#0066cc;}
 .flex-responsive{display:flex; gap:2rem; flex-wrap:wrap; align-items:center;}
 .preview-img{flex:1 1 350px; border-radius:8px;}
 .preview-content{flex:1 1 350px;}
+
+/* Headings */
+h2{font-size:1.8rem; font-weight:600; color:#222; margin-bottom:1rem; position:relative;}
+h2::after{content:""; width:60px; height:3px; background:var(--accent); position:absolute; left:0; bottom:-8px; border-radius:2px;}
+.text-center h2::after{left:50%; transform:translateX(-50%);} 
+/* subtle fade */
+section{animation:fadeInUp .6s ease both;}
+@keyframes fadeInUp{from{opacity:0; transform:translateY(30px);}to{opacity:1; transform:translateY(0);}}
+
+/* Buttons */
+.btn-primary,.btn-secondary{box-shadow:0 2px 6px rgba(0,0,0,.15);} 
+.btn-primary:hover,.btn-secondary:hover{transform:translateY(-2px); box-shadow:0 4px 10px rgba(0,0,0,.2);} 
+
+/* Service card hover */
+.service-card{transition:transform .3s, box-shadow .3s;}
+.service-card:hover{transform:translateY(-6px); box-shadow:0 8px 20px rgba(0,0,0,.08);} 
+
+/* Header scroll shadow */
+.scrolled .site-header{box-shadow:0 4px 8px rgba(0,0,0,.08);} 
 
 /* Header */
 .site-header{background:#fff; box-shadow:0 2px 4px rgba(0,0,0,.05); position:sticky; top:0; z-index:1000;}
@@ -62,4 +87,14 @@ a{text-decoration:none; color:#0066cc;}
   .nav-toggle{display:block;}
   .flex-responsive{flex-direction:column;}
   .hero-content h1{font-size:2rem;}
+}
+
+/* Fine-tune nav dropdown */
+.main-nav a{position:relative; padding-bottom:4px;}
+.main-nav a::after{content:""; position:absolute; left:0; bottom:0; width:0; height:2px; background:var(--accent); transition:.3s;}
+.main-nav a:hover::after,.main-nav a.active::after{width:100%;}
+
+/* Hero parallax */
+@media(min-width:769px){
+  .hero{background-attachment:fixed;}
 }

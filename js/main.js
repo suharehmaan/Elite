@@ -405,4 +405,14 @@ document.addEventListener('DOMContentLoaded', ()=>{
   // Set current year in footer
   const yearSpan=document.getElementById('year');
   if(yearSpan){yearSpan.textContent=new Date().getFullYear();}
+
+  // header shadow on scroll
+  const header=document.querySelector('.site-header');
+  window.addEventListener('scroll',()=>{
+    if(window.scrollY>50){
+      header.classList.add('scrolled');
+    }else{
+      header.classList.remove('scrolled');
+    }
+  });
 });
