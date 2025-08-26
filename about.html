@@ -1,259 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>About Us - Elite HomeCare | Changing the Way the World Ages</title>
-  <meta name="description" content="Elite HomeCare LLC - A family-owned home health care service in Middlesex County, New Jersey. Owned and operated by a Registered Nurse, providing compassionate care with excellence and reliability.">
-  <meta name="keywords" content="Elite HomeCare, home health care, New Jersey, Middlesex County, registered nurse, family-owned, senior care, home care services">
-  <meta name="author" content="Elite HomeCare LLC">
-  <meta property="og:title" content="About Us - Elite HomeCare | Changing the Way the World Ages">
-  <meta property="og:description" content="Elite HomeCare LLC - A family-owned home health care service providing compassionate care with excellence and reliability in New Jersey.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://elitehomecare.com/about.html">
-  <link rel="canonical" href="https://elitehomecare.com/about.html">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/about.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us – Elite Home Care</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-
-  <!-- Top Header Bar -->
-  <div class="top-header">
-    <div class="container">
-      <div class="d-flex justify-content-between align-items-center">
-        <div class="d-flex align-items-center">
-          <span class="me-4"><i class="bi bi-clock-fill me-2"></i>24/7 service available</span>
-          <span class="me-4"><i class="bi bi-telephone-fill me-2"></i>(732) 964.0062</span>
-          <span class="me-4"><i class="bi bi-printer-fill me-2"></i>fax (732) 317.1695</span>
-        </div>
-        <div class="d-flex align-items-center">
-          <a href="#" class="download-link me-4">
-            <i class="bi bi-file-earmark-text me-2"></i>
-            <span>our brochure.png</span>
-            <span class="download-text">download now</span>
-          </a>
-          <div class="nav-icons me-4">
-            <a href="index.html" class="me-2" title="Home"><i class="bi bi-house"></i></a>
-            <a href="blog.html" class="me-2" title="Our Blog"><i class="bi bi-journal-text"></i></a>
-            <a href="contact.html" class="me-2" title="Contact Us"><i class="bi bi-envelope"></i></a>
-          </div>
-          <div class="social-icons me-4">
-            <a href="#" class="me-2"><i class="bi bi-facebook"></i></a>
-            <a href="#" class="me-2"><i class="bi bi-linkedin"></i></a>
-            <a href="#" class="me-2"><i class="bi bi-search"></i></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Main Navigation Bar -->
-  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
-    <div class="container">
-      <a class="navbar-brand" href="index.html">
-        <div class="logo">
-          <div class="logo-icon me-2">
-            <i class="bi bi-shield-check"></i>
-          </div>
-          <div class="logo-text">
-            <span class="elite">Elite</span>
-            <span class="homecare">HOMECARE</span>
-          </div>
-        </div>
-      </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-        <ul class="navbar-nav">
-          <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
-          <li class="nav-item"><a class="nav-link active" href="about.html">ABOUT US</a></li>
-          <li class="nav-item"><a class="nav-link" href="services.html">SERVICES</a></li>
-          <li class="nav-item"><a class="nav-link" href="careers.html">CAREERS</a></li>
-          <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT US</a></li>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container flex-between">
+      <a class="logo" href="index.html">Elite&nbsp;Home&nbsp;Care</a>
+      <nav id="mainNav" class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
-      </div>
+      </nav>
+      <button aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
     </div>
-  </nav>
+  </header>
 
-  <!-- Hero Section -->
-  <div class="hero-section">
-    <div class="hero-background">
-      <div class="container">
-        <div class="hero-content">
-          <div class="breadcrumb-nav">
-            <span>Elite HomeCare > About us</span>
-          </div>
-          <div class="hero-text-box">
-            <h1 class="hero-title">Changing the way the world ages.</h1>
-            <p class="hero-subtitle">We offer a person-centred approach to keep seniors safe and sound at home, instead of anywhere else.</p>
-          </div>
-        </div>
-      </div>
+  <!-- Hero Banner -->
+  <section class="hero" style="background-image:url('https://images.unsplash.com/photo-1509817316-0f6f34f7132f?auto=format&fit=crop&w=1600&q=60');">
+    <div class="overlay"></div>
+    <div class="container text-center hero-content">
+      <h1>About Elite Home Care</h1>
+      <p>Committed to providing compassionate in-home support since 2010.</p>
     </div>
-    <div class="scroll-indicator">
-      <i class="bi bi-chevron-down"></i>
-    </div>
-  </div>
+  </section>
 
-  <!-- Our Proud History Section -->
-  <section class="proud-history-section py-5">
+  <!-- Company Story -->
+  <section class="section-pad container">
+    <h2>Our Story</h2>
+    <p>Founded by healthcare professionals, Elite Home Care began with one simple mission: to help seniors and individuals with disabilities live safely and happily in the comfort of their own homes. Over the years, we have grown into a trusted agency serving dozens of communities while maintaining a personalized touch.</p>
+  </section>
+
+  <!-- Values -->
+  <section class="section-grey section-pad">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-lg-8">
-          <h2 class="section-title">Our proud history</h2>
-          <div class="underline"></div>
-          <div class="history-content">
-            <p>Elite HomeCare LLC is an organization in Middlesex County, New Jersey, specializing in Home Health Care Services. We are owned and operated by a Registered Nurse, and we are a family-owned business. We build solid relationships and make a significant difference in the lives of our loved ones.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 text-center">
-          <a href="#" class="btn btn-primary download-brochure-btn">
-            <i class="bi bi-download me-2"></i>
-            DOWNLOAD BROCHURE
-          </a>
-        </div>
+      <h2 class="text-center">Our Core Values</h2>
+      <div class="service-grid">
+        <div class="service-card"><h3>Compassion</h3><p>We care deeply about every client’s wellbeing.</p></div>
+        <div class="service-card"><h3>Reliability</h3><p>You can count on us 24/7 for consistent support.</p></div>
+        <div class="service-card"><h3>Dignity</h3><p>We respect and protect each individual’s independence.</p></div>
+        <div class="service-card"><h3>Excellence</h3><p>Our caregivers undergo continuous training to deliver top-tier care.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- Informational Text Blocks -->
-  <section class="info-blocks-section py-5">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6">
-          <div class="info-block">
-            <p>We understand the needs of our community and provide care with compassion, excellence, and reliability. Our commitment to quality care has made us a trusted partner for families throughout New Jersey.</p>
-            <p>Elite HomeCare offers a broad spectrum of services and a team of professionals catering to a wide range of needs, from children to seniors. We are dedicated to providing personalized care that meets the unique requirements of each individual and family.</p>
-          </div>
-        </div>
-        <div class="col-lg-6">
-          <div class="info-block">
-            <p>We provide the best for our loved ones by investing in home health professionals and continuous training for our caregivers. We emphasize care with respect and dignity, ensuring that our staff are extraordinary people who are committed to making a positive impact in the lives of those we serve.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Equal Opportunity Provider Section -->
-  <section class="equal-opportunity-section py-5 bg-light">
-    <div class="container">
-      <div class="row align-items-center">
-        <div class="col-lg-8">
-          <h2 class="section-title">We are an Equal Opportunity Provider and Employer</h2>
-          <div class="equal-opportunity-content">
-            <p>Elite HomeCare LLC does not discriminate based on gender, color, race, origin, ethnicity, orientation, or creed. We are committed to providing equal opportunities for all individuals.</p>
-            <p>We serve Middlesex, Mercer, Somerset, Union, and Essex counties. We are licensed, bonded, accredited, insured, and compliant with all regulations. Our staff includes nurses, physicians, CNAs, home health aides, and personal care assistants.</p>
-            <p>Each staff member is carefully selected, screened, and trained to ensure the highest quality of care for our clients.</p>
-          </div>
-        </div>
-        <div class="col-lg-4">
-          <div class="caregiver-image">
-            <img src="assets/eliteacc.jpg.bv_resized_desktop.jpg.bv.webp" alt="Caregiver providing care to elderly client" class="img-fluid rounded-3">
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials Section -->
-  <section class="testimonials-section py-5">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6">
-          <div class="testimonial-card">
-            <div class="testimonial-content">
-              <div class="quote-icon">
-                <i class="bi bi-quote"></i>
-              </div>
-              <p class="testimonial-text">"We are confident leaving mother in Elite HomeCare's quality care! They deliver wonderful services with a personal touch! I recommend Elite HomeCare! They provide the highest quality of care in New Jersey"</p>
-              <div class="testimonial-author">
-                <strong>Tyler M.</strong>
-                <span>New Jersey</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-6">
-          <div class="testimonial-card">
-            <div class="testimonial-content">
-              <div class="quote-icon">
-                <i class="bi bi-quote"></i>
-              </div>
-              <p class="testimonial-text">"My mom's primary caregiver is wonderful. The nurse is wonderful, and the overall experience was awesome!"</p>
-              <div class="testimonial-author">
-                <strong>Debbie S.</strong>
-                <span>Somerset County</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="testimonial-navigation">
-        <button class="nav-arrow prev-arrow">
-          <i class="bi bi-chevron-left"></i>
-        </button>
-        <button class="nav-arrow next-arrow">
-          <i class="bi bi-chevron-right"></i>
-        </button>
-      </div>
+  <!-- Team -->
+  <section class="section-pad container">
+    <h2 class="text-center">Leadership Team</h2>
+    <div class="service-grid">
+      <div class="service-card"><h3>Jane Williams, RN</h3><p>Founder &amp; Director of Nursing</p></div>
+      <div class="service-card"><h3>Michael Chen</h3><p>Operations Manager</p></div>
+      <div class="service-card"><h3>Sarah Gomez</h3><p>Client Relations Coordinator</p></div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="scroll-to-top-wrapper text-center mb-4">
-        <button class="scroll-to-top" id="scrollToTop">
-          <i class="bi bi-arrow-up"></i>
-        </button>
-      </div>
-      
-      <div class="row">
-        <div class="col-md-4">
-          <h6 class="footer-heading">OFFICE ADDRESS</h6>
-          <p class="footer-text">1215 Livingston Ave. Suite #308<br>North Brunswick, NJ 08902</p>
-        </div>
-        <div class="col-md-4">
-          <h6 class="footer-heading">CONTACT US</h6>
-          <p class="footer-text">
-            <i class="bi bi-telephone-fill me-2"></i>(732) 964.0062<br>
-            <i class="bi bi-printer-fill me-2"></i>(732) 317.1695
-          </p>
-        </div>
-        <div class="col-md-4">
-          <h6 class="footer-heading">SHORTCUT</h6>
-          <ul class="footer-links">
-            <li><a href="index.html">home</a></li>
-            <li><a href="about.html">about us</a></li>
-            <li><a href="services.html">services</a></li>
-            <li><a href="careers.html">careers</a></li>
-            <li><a href="blog.html">blog</a></li>
-            <li><a href="#">site map</a></li>
-            <li><a href="contact.html">contact us</a></li>
-            <li><a href="#">privacy policy - terms and conditions</a></li>
-          </ul>
-        </div>
-      </div>
-      
-      <div class="footer-bottom">
-        <div class="d-flex justify-content-between align-items-center">
-          <div class="social-icons">
-            <a href="#" class="me-3"><i class="bi bi-twitter"></i></a>
-            <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
-            <a href="#" class="me-3"><i class="bi bi-linkedin"></i></a>
-          </div>
-          <small>Elite HomeCare LLC © 2024. Designed by Pheegoh</small>
-        </div>
+  <footer class="site-footer">
+    <div class="container flex-between">
+      <p>&copy; <span id="year"></span> Elite Home Care. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook">Fb</a>
+        <a href="#" aria-label="Twitter">Tw</a>
+        <a href="#" aria-label="Instagram">Ig</a>
       </div>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

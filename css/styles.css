@@ -1,0 +1,100 @@
+/* Google Font Poppins already loaded in HTML */
+*{
+  margin:0; padding:0; box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+:root{
+  --accent:#0066cc;
+  --accent-dark:#004c99;
+  --light-grey:#f7f7f7;
+}
+
+body{color:#333; line-height:1.6; background:#fff;}
+img{max-width:100%; display:block;}
+a{text-decoration:none; color:#0066cc;}
+.btn-primary,.btn-secondary,.btn-link{
+  display:inline-block; padding:0.75rem 1.5rem; border-radius:4px; transition:background .3s;
+}
+.btn-primary{background:#0066cc; color:#fff;}
+.btn-primary:hover{background:#004c99;}
+.btn-secondary{border:2px solid #0066cc; color:#0066cc;}
+.btn-secondary:hover{background:#0066cc; color:#fff;}
+.btn-link{color:#0066cc; font-weight:600;}
+.section-pad{padding:4rem 0;}
+.section-grey{background:#f7f7f7;}
+.text-center{text-align:center;}
+.container{width:90%; max-width:1150px; margin:auto;}
+.flex-between{display:flex; justify-content:space-between; align-items:center;}
+.flex-responsive{display:flex; gap:2rem; flex-wrap:wrap; align-items:center;}
+.preview-img{flex:1 1 350px; border-radius:8px;}
+.preview-content{flex:1 1 350px;}
+
+/* Headings */
+h2{font-size:1.8rem; font-weight:600; color:#222; margin-bottom:1rem; position:relative;}
+h2::after{content:""; width:60px; height:3px; background:var(--accent); position:absolute; left:0; bottom:-8px; border-radius:2px;}
+.text-center h2::after{left:50%; transform:translateX(-50%);} 
+/* subtle fade */
+section{animation:none;}
+@keyframes fadeInUp{from{} to{}} /* neutralized */
+
+/* Buttons */
+.btn-primary,.btn-secondary{box-shadow:none; transition:none;}
+.btn-primary:hover,.btn-secondary:hover{transform:none; box-shadow:none;}
+
+/* Service card hover */
+.service-card{transition:none;}
+.service-card:hover{transform:none; box-shadow:none;} 
+
+/* Header scroll shadow */
+.scrolled .site-header{box-shadow:0 4px 8px rgba(0,0,0,.08);} 
+
+/* Header */
+.site-header{background:#fff; box-shadow:0 2px 4px rgba(0,0,0,.05); position:sticky; top:0; z-index:1000; padding:1rem 0;}
+.logo{font-size:1.5rem; font-weight:600; color:#0066cc;}
+.main-nav ul{display:flex; gap:1.5rem; list-style:none;}
+.main-nav a{color:#333; font-weight:500;}
+.main-nav a.active,.main-nav a:hover{color:#0066cc;}
+.nav-toggle{display:none; font-size:1.5rem; background:none; border:none; cursor:pointer;}
+
+/* Hero */
+.hero{position:relative; background-size:cover; background-position:center; min-height:70vh; display:flex; align-items:center; justify-content:center;}
+.hero .overlay{position:absolute; inset:0; background:rgba(0,0,0,.55);} 
+.hero-content{position:relative; color:#fff;}
+.hero-content h1{font-size:2.5rem; margin-bottom:1rem;}
+.hero-content p{margin-bottom:2rem; font-size:1.1rem;}
+
+/* Services Preview */
+.service-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:2rem; margin:2rem 0;}
+.service-card{background:#fff; padding:1.5rem; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,.05); text-align:center;}
+.service-card h3{margin-bottom:0.5rem; color:#0066cc; font-size:1.2rem;}
+
+/* CTA banner */
+.cta-banner{position:relative; background-size:cover; background-position:center; padding:4rem 0;}
+.cta-banner .overlay{position:absolute; inset:0; background:rgba(0,0,0,.6);} 
+.cta-banner .container{position:relative; color:#fff;}
+.cta-banner h2{font-size:2rem; margin-bottom:1.5rem;}
+
+/* Footer */
+.site-footer{background:#222; color:#ccc; padding:2rem 0; font-size:0.9rem;}
+.site-footer a{color:#ccc; margin-left:1rem;}
+.site-footer a:hover{color:#fff;}
+
+/* Responsive */
+@media(max-width:768px){
+  .main-nav{position:absolute; top:100%; right:0; background:#fff; width:200px; transform:translateY(-100%); opacity:0; pointer-events:none; transition:.3s; box-shadow:0 2px 8px rgba(0,0,0,.05);}
+  .main-nav.open{transform:translateY(0); opacity:1; pointer-events:auto;}
+  .main-nav ul{flex-direction:column; padding:1rem;}
+  .nav-toggle{display:block;}
+  .flex-responsive{flex-direction:column;}
+  .hero-content h1{font-size:2rem;}
+}
+
+/* Fine-tune nav dropdown */
+.main-nav a{position:relative; padding-bottom:4px;}
+.main-nav a::after{content:""; position:absolute; left:0; bottom:0; width:0; height:2px; background:var(--accent); transition:none;}
+.main-nav a:hover::after,.main-nav a.active::after{width:100%;}
+
+/* Hero parallax */
+@media(min-width:769px){
+  .hero{background-attachment:scroll;}
+}
