@@ -391,3 +391,18 @@ document.addEventListener('DOMContentLoaded', function() {
     // Initialize page
     console.log('Elite HomeCare landing page initialized successfully!');
 });
+
+// Mobile nav toggle
+document.addEventListener('DOMContentLoaded', ()=>{
+  const navToggle=document.getElementById('navToggle');
+  const mainNav=document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click', ()=>{
+      mainNav.classList.toggle('open');
+    });
+  }
+
+  // Set current year in footer
+  const yearSpan=document.getElementById('year');
+  if(yearSpan){yearSpan.textContent=new Date().getFullYear();}
+});
