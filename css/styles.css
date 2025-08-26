@@ -34,22 +34,22 @@ h2{font-size:1.8rem; font-weight:600; color:#222; margin-bottom:1rem; position:r
 h2::after{content:""; width:60px; height:3px; background:var(--accent); position:absolute; left:0; bottom:-8px; border-radius:2px;}
 .text-center h2::after{left:50%; transform:translateX(-50%);} 
 /* subtle fade */
-section{animation:fadeInUp .6s ease both;}
-@keyframes fadeInUp{from{opacity:0; transform:translateY(30px);}to{opacity:1; transform:translateY(0);}}
+section{animation:none;}
+@keyframes fadeInUp{from{} to{}} /* neutralized */
 
 /* Buttons */
-.btn-primary,.btn-secondary{box-shadow:0 2px 6px rgba(0,0,0,.15);} 
-.btn-primary:hover,.btn-secondary:hover{transform:translateY(-2px); box-shadow:0 4px 10px rgba(0,0,0,.2);} 
+.btn-primary,.btn-secondary{box-shadow:none; transition:none;}
+.btn-primary:hover,.btn-secondary:hover{transform:none; box-shadow:none;}
 
 /* Service card hover */
-.service-card{transition:transform .3s, box-shadow .3s;}
-.service-card:hover{transform:translateY(-6px); box-shadow:0 8px 20px rgba(0,0,0,.08);} 
+.service-card{transition:none;}
+.service-card:hover{transform:none; box-shadow:none;} 
 
 /* Header scroll shadow */
 .scrolled .site-header{box-shadow:0 4px 8px rgba(0,0,0,.08);} 
 
 /* Header */
-.site-header{background:#fff; box-shadow:0 2px 4px rgba(0,0,0,.05); position:sticky; top:0; z-index:1000;}
+.site-header{background:#fff; box-shadow:0 2px 4px rgba(0,0,0,.05); position:sticky; top:0; z-index:1000; padding:1rem 0;}
 .logo{font-size:1.5rem; font-weight:600; color:#0066cc;}
 .main-nav ul{display:flex; gap:1.5rem; list-style:none;}
 .main-nav a{color:#333; font-weight:500;}
@@ -91,10 +91,10 @@ section{animation:fadeInUp .6s ease both;}
 
 /* Fine-tune nav dropdown */
 .main-nav a{position:relative; padding-bottom:4px;}
-.main-nav a::after{content:""; position:absolute; left:0; bottom:0; width:0; height:2px; background:var(--accent); transition:.3s;}
+.main-nav a::after{content:""; position:absolute; left:0; bottom:0; width:0; height:2px; background:var(--accent); transition:none;}
 .main-nav a:hover::after,.main-nav a.active::after{width:100%;}
 
 /* Hero parallax */
 @media(min-width:769px){
-  .hero{background-attachment:fixed;}
+  .hero{background-attachment:scroll;}
 }
